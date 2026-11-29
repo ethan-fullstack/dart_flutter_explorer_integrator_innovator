@@ -10,6 +10,12 @@ Ruta práctica de programación con **Dart** y desarrollo de aplicaciones con **
 - [Laboratorio 04 — Introducción a la programación orientada a objetos en Dart](laboratorios/laboratorio-04.md)
 - [Laboratorio 05 — POO avanzada, manejo de datos, JSON y pruebas en Dart](laboratorios/laboratorio-05.md)
 
+## Proyecto integrador — AgroDiversa con Flutter
+
+Después de los fundamentos de Dart, construirás una aplicación Android de exploración agrícola en un mismo proyecto acumulativo. Esta serie tiene numeración propia para conservar los cinco laboratorios de Dart anteriores.
+
+- [AgroDiversa · Laboratorio 01 — Creación y configuración de un proyecto Flutter](laboratorios/agrodiversa/laboratorio-01.md)
+
 ## Cómo se aprende
 
 Cada laboratorio combina conceptos explicados desde cero, ejemplos ejecutables, ejercicios, depuración, retos y comprobaciones. Los laboratorios avanzan desde programas de consola hacia la aplicación **AgroDiversa**, un explorador de información agrícola de Colombia.
@@ -33,8 +39,10 @@ agrodiversa-learning/
 │   └── dart_lab_03/
 ├── lab-04/
 │   └── dart_lab_04/
-└── lab-05/
-    └── dart_lab_05/
+├── lab-05/
+│   └── dart_lab_05/
+└── agrodiversa/
+    └── app/
 ```
 
 Cada nuevo laboratorio **conserva los anteriores**, incorpora funcionalidades y deja commits significativos que permitan comprender su evolución, sin un número mínimo artificial. Tras completar cada práctica, el **README principal del repositorio individual** debe actualizarse con su estado, instrucciones de ejecución y principales cambios.
