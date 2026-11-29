@@ -15,6 +15,7 @@ Ruta práctica de programación con **Dart** y desarrollo de aplicaciones con **
 Después de los fundamentos de Dart, construirás una aplicación Android de exploración agrícola en un mismo proyecto acumulativo. Esta serie tiene numeración propia para conservar los cinco laboratorios de Dart anteriores.
 
 - [AgroDiversa · Laboratorio 01 — Creación y configuración de un proyecto Flutter](laboratorios/agrodiversa/laboratorio-01.md)
+- [AgroDiversa · Laboratorio 02 — Construcción de la interfaz gráfica con Flutter](laboratorios/agrodiversa/laboratorio-02.md)
 
 ## Cómo se aprende
 
